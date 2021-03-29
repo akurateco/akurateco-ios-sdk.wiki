@@ -20,12 +20,11 @@ Hold funds will be transferred to Merchants account.
  * @param amount the amount for capture. Only one partial capture is allowed. Numbers in the form XXXX.XX (without leading zeros).
  * @param callback the [AkuratecoCaptureCallback].
  */
-@discardableResult
-public func execute(transactionId: String,
-                    payerEmail: String,
-                    cardNumber: String,
-                    amount: Double?,
-                    callback: @escaping AkuratecoCaptureCallback) -> URLSessionDataTas
+func execute(transactionId: String,
+             payerEmail: String,
+             cardNumber: String,
+             amount: Double?,
+             callback: @escaping AkuratecoCaptureCallback) -> URLSessionDataTas
 ```
 
 2. The CAPTURE Adapter operation method based on the hash data:
@@ -36,11 +35,10 @@ public func execute(transactionId: String,
  * @param amount the amount for capture. Only one partial capture is allowed. Numbers in the form XXXX.XX (without leading zeros).
  * @param callback the [AkuratecoCaptureCallback].
  */
-@discardableResult
-public func execute(transactionId: String,
-                    hash: String,
-                    amount: Double?,
-                    callback: @escaping AkuratecoCaptureCallback) -> URLSessionDataTask
+func execute(transactionId: String,
+             hash: String,
+             amount: Double?,
+             callback: @escaping AkuratecoCaptureCallback) -> URLSessionDataTask
 ```
  
 3. The `AkuratecoCaptureCallback` results:

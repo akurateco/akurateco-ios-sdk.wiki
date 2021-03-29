@@ -47,6 +47,6 @@ func execute(transactionId: String,
 
 | Result | Description |
 |-|-|
-| `AkuratecoCreditvoidResult.Success` | success result. |
+| `AkuratecoCreditvoidResult.success` | success result. |
 
 #### [Go to GET_TRANS_STATUS](https://github.com/akurateco/akurateco-ios-sdk/wiki/GET_TRANS_STATUS)
